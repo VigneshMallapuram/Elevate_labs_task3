@@ -17,7 +17,9 @@ The objective of this task was to perform a basic vulnerability assessment on a 
 
 ### Step 1: Install Nessus Essentials
 
-Downloaded and installed Nessus Essentials from the official Tenable website. After installation, the vulnerability plugins were downloaded and initialized.
+Download and install Nessus Essentials from the official Tenable website. After installation, the vulnerability plugins were downloaded and initialized.
+download from here
+https://www.tenable.com/products/nessus/nessus-essentials
 
 ### Step 2: Configure Scan Target
 
